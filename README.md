@@ -4,6 +4,10 @@ A cloud application that simulates three objects, such as stars, moving under ea
 
 **Uni coursework (2025)**
 
+
+https://github.com/user-attachments/assets/fdeb5615-718e-4af1-a8bb-e5e7aeebddba
+
+
 The project had two stages. I built the first version on my own. The second was a team project with one partner, and
 this page covers my part of it.
 
@@ -78,7 +82,10 @@ They have been corrected.
 
 ## Demo video
 
-*Coming soon.*
+
+https://github.com/user-attachments/assets/5162195e-666b-49a4-8e47-4060320f1b5a
+
+
 
 ## Code
 
